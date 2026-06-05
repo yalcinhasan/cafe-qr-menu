@@ -1,0 +1,142 @@
+[
+  {
+    "categoryId": "sicak-kahveler",
+    "categoryName": "Sıcak Kahveler",
+    "items": [
+      { "id": 1, "name": "Americano", "description": "Yumuşak içimli, suyla seyreltilmiş espresso.", "image":"/images/americano.jpg", "price": 150 },
+      { "id": 2, "name": "Latte", "description": "Espresso ve buharda süt dengesi.","image":"/images/latte.jpg", "price": 150 },
+      { "id": 3, "name": "Mocha", "description": "Espresso, çikolata ve süt birleşimi.","image":"/images/mocha.jpg", "price": 150 },
+      { "id": 4, "name": "White Mocha", "description": "Beyaz çikolata, espresso ve süt uyumu.","image":"/images/whitemocha.jpg", "price": 230 },
+      { "id": 5, "name": "Espresso", "description": "Yoğun aromalı, saf İtalyan kahvesi.","image":"/images/espresso.jpg", "price": 100 },
+      { "id": 6, "name": "Türk Kahvesi", "description": "Geleneksel yöntemle pişirilen yoğun kahve.","image":"/images/turkkahve.jpg", "price": 150 },
+      { "id": 7, "name": "Menengiç Kahvesi", "description": "Menengiç meyvesinden, yumuşak aromalı kahve.","image":"/images/menengic.jpg", "price": 180 },
+      { "id": 8, "name": "Dibek Kahvesi", "description": "Öğütülmüş baharatlarla zenginleştirilmiş kahve.","image":"/images/dibek.jpg", "price": 180 }
+
+
+    ]
+  },
+
+  {
+    "categoryId": "soguk-kahveler",
+    "categoryName": "Soğuk Kahveler",
+    "items": [
+      { "id": 1, "name": "Ice-Americano", "description": "Soğuk ve yumuşak içimli, suyla seyreltilmiş espresso. ","image":"/images/iceamericano.jpg", "price": 150 },
+      { "id": 2, "name": "Ice-Latte", "description": "Soğuk, espresso ve buharda süt dengesi.","image":"/images/icelatte.jpg", "price": 150 },
+      { "id": 3, "name": "Ice-Mocha", "description": "Soğuk espresso, çikolata ve süt birleşimi.","image":"/images/icemocha.jpg", "price": 230 },
+      { "id": 4, "name": "Ice-White Mocha", "description": "Soğuk, beyaz çikolata, espresso ve süt uyumu.","image":"/images/icewmocha.jpg", "price": 230 }
+
+
+    ]
+  },
+  {
+    "categoryId": "caylar",
+    "categoryName": "Çay Çeşitleri",
+    "items": [
+      { "id": 1, "name": "Çay", "description": "Sıcak demleme çay","image":"/images/cay.jpg", "price": 50 },
+      { "id": 2, "name": "Bitki Çayı", "description": "Bitki aromalı çay çeşitleri","image":"/images/bitkicay.jpg", "price": 150 }
+      
+
+
+    ]
+  },
+   {
+    "categoryId": "milkshake",
+    "categoryName": "Milkshake",
+    "items": [
+      { "id": 1, "name": "Çilekli Milkshake", "description": "Taze çilek ve süt lezzeti.","image":"/images/cilekmilk.jpg", "price": 250 },
+      { "id": 2, "name": "Orman Meyveli Milkshake", "description": "Karışık orman meyveleriyle ferah tat.","image":"/images/ormanmilk.jpg", "price": 250 },
+      { "id": 3, "name": "Muzlu Milkshake", "description": "Muz aromalı, yoğun ve kremamsı lezzet.","image":"/images/muzlumilk.jpg", "price": 250 },
+      { "id": 4, "name": "Mango&Kavun Milkshake", "description": "Tropikal mango ve kavun ferahlığı.","image":"/images/mangomilk.jpg", "price": 250 }
+    ]
+  },
+
+  {
+    "categoryId": "frozenler",
+    "categoryName": "Frozenler",
+    "items": [
+      { "id": 1, "name": "Meyveli Frozen", "description": "Çilek, mango, şeftali, kavun, karpuz, vişne, frambuaz ve muz.","image":"/images/meyvef.jpg", "price": 250 },
+      { "id": 2, "name": "Tropikal ve Egzotik", "description": "Çilek, mango, şeftali, kavun, karpuz, vişne, frambuaz ve muz.","image":"/images/tropf.jpg", "price": 250 },
+      { "id": 3, "name": "Ferahlatıcı Notalar", "description": "Yeşil elma ve limonata (limonlu) frozen.","image":"/images/ferahf.jpg", "price": 250 }
+    ]
+  },
+
+  {
+    "categoryId": "soguk-icecekler",
+    "categoryName": "Soğuk İçecekler",
+    "items": [
+      { "id": 1, "name": "Su", "description": "Su","image":"/images/su.jpg", "price": 30 },
+      { "id": 2, "name": "Kola", "description": "Kola","image":"/images/cola.jpg", "price": 110 },
+      { "id": 3, "name": "Fanta", "description": "Fanta","image":"/images/fanta.jpg", "price": 110 },
+      { "id": 4, "name": "Soğuk Çay Çeşitleri", "description": "Karpuz, Şeftali, Mango&Ananas, Limon","image":"/images/fusetea.jpg", "price": 130 },
+      { "id": 5, "name": "Sade Soda", "description": "Sade Soda","image":"/images/sadesoda.jpg", "price": 80 },
+      { "id": 6, "name": "Meyveli Soda", "description": "Meyveli soda çeşitleri","image":"/images/msoda.jpg", "price": 100 },
+      { "id": 7, "name": "Churchill", "description": "Soda, taze sıkılmış limon ve tuz ile hazırlanan ferahlatıcı soğuk içecek","image":"/images/churchill.jpg", "price": 100 },
+      { "id": 8, "name": "Enerji İçeceği", "description": "Enerji içeceği","image":"/images/redbull.jpg", "price": 95 }
+
+    ]
+  },
+
+  {
+    "categoryId": "nargileler",
+    "categoryName": "Nargile Çeşitleri",
+    "items": [
+      { "id": 1, "name": "Lemon Nane", "image":"/images/nargile.png", "price": 30 },
+      { "id": 2, "name": "Lemon", "image":"/images/nargile.png", "price": 110 },
+      { "id": 3, "name": "Nane", "image":"/images/nargile.png", "price": 110 },
+      { "id": 4, "name": "Domenico","image":"/images/nargile.png", "price": 130 },
+      { "id": 5, "name": "Kavun", "image":"/images/nargile.png", "price": 80 },
+      { "id": 6, "name": "Çift Elmalı", "image":"/images/nargile.png", "price": 100 },
+      { "id": 7, "name": "Karpuz", "image":"/images/nargile.png", "price": 100 },
+      { "id": 8, "name": "Çelik", "image":"/images/nargile.png", "price": 95 },
+      { "id": 9, "name": "Damla Sakızlı", "image":"/images/nargile.png", "price": 95 },
+      { "id": 10, "name": "Tek ELma", "image":"/images/nargile.png", "price": 95 },
+      { "id": 11, "name": "Anason", "image":"/images/nargile.png", "price": 95 },
+      { "id": 12, "name": "Love 66", "image":"/images/nargile.png", "price": 95 },
+      { "id": 13, "name": "Love 21", "image":"/images/nargile.png", "price": 95 },
+      { "id": 14, "name": "İstanbul", "image":"/images/nargile.png", "price": 95 },
+      { "id": 15, "name": "İzmir", "image":"/images/nargile.png", "price": 95 },
+      { "id": 16, "name": "Mosko", "image":"/images/nargile.png", "price": 95 },
+      { "id": 17, "name": "Yaban Mersin", "image":"/images/nargile.png", "price": 95 },
+      { "id": 18, "name": "Şeftali", "image":"/images/nargile.png", "price": 95 },
+      { "id": 19, "name": "Mango Tango", "image":"/images/nargile.png", "price": 95 },
+      { "id": 20, "name": "Cappuccino", "image":"/images/nargile.png", "price": 95 },
+      { "id": 21, "name": "Kola Limon", "image":"/images/nargile.png", "price": 95 },
+      { "id": 22, "name": "Üzüm", "image":"/images/nargile.png", "price": 95 },
+      { "id": 23, "name": "Hindistan Cevizi", "image":"/images/nargile.png", "price": 95 },
+      { "id": 24, "name": "Bisküvi", "image":"/images/nargile.png", "price": 95 },
+      { "id": 25, "name": "Dondurmalı", "image":"/images/nargile.png", "price": 95 },
+      { "id": 26, "name": "Dejavu", "image":"/images/nargile.png", "price": 95 },
+      { "id": 27, "name": "Diamond", "image":"/images/nargile.png", "price": 95 },
+      { "id": 28, "name": "Honolulu", "image":"/images/nargile.png", "price": 95 },
+      { "id": 29, "name": "Leydi", "image":"/images/nargile.png", "price": 95 },
+      { "id": 30, "name": "Çilek", "image":"/images/nargile.png", "price": 95 },
+      { "id": 31, "name": "Nane Sakız", "image":"/images/nargile.png", "price": 95 },
+      { "id": 32, "name": "Yaban Mersin Nane", "image":"/images/nargile.png", "price": 95 }
+
+    ]
+  },
+
+  {
+    "categoryId": "tatlilar",
+    "categoryName": "Tatlılar",
+    "items": [
+      { "id": 1, "name": "Sütlaç", "description": "Fırınlanmış, geleneksel sütlü pirinç tatlısı.","image":"/images/sutlac.jpg", "price": 150 },
+      { "id": 2, "name": "Magnolya", "description": "Bisküvi, meyve ve krema uyumu.","image":"/images/magnolia.jpg", "price": 200 },
+      { "id": 3, "name": "Tiramisu", "description": "Kahveli, mascarponeli İtalyan lezzeti.","image":"/images/tiramisu.jpg", "price": 140 },
+      { "id": 4, "name": "Cheesecake", "description": "Krem peynirli, yumuşak dokulu tatlı.","image":"/images/cheesecake.jpg", "price": 140 }
+
+    ]
+  },
+
+  {
+    "categoryId": "tostlar",
+    "categoryName": "Atıştırmalıklar",
+    "items": [
+      { "id": 1, "name": "Sade Tost ", "description": "Sade Tost","image":"/images/stost.jpg", "price": 120 },
+      { "id": 2, "name": "Karışık Tost", "description": "Sucuk + Kaşar","image":"/images/karisiktost.jpg", "price": 150 },
+      { "id": 3, "name": "Kavurmalı Tost", "description": "Kavurmalı tost","image":"/images/kavurmalitost.jpg", "price": 200 },
+      { "id": 4, "name": "Gözleme", "description":"Peynir, patates ve kıymalı gözleme", "image":"/images/gozleme.jpg", "price":150}
+    ]
+  }
+  
+]

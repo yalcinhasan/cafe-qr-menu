@@ -1,0 +1,279 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+/* Temel Ayarlar */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #050201; 
+  color: #fff;
+  overflow-x: hidden; 
+}
+
+.menu-container {
+  width: 100%;
+  max-width: 600px;
+  margin: 0 auto;
+  background: linear-gradient(to bottom, #1A0F0A 0%, #050201 100%);
+  min-height: 100vh;
+}
+
+/* Başlık Bölümü */
+.header {
+  text-align: center;
+  padding: 30px 20px 40px 20px;
+  background: radial-gradient(circle at top left, #3A2315 0%, #1A0F0A 100%);
+  width: 100%;
+  position: relative;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+}
+.back-btn {
+  position: absolute;
+  top: 20px;
+  left: 15px;
+  background: transparent;
+  border: 1px solid #C5A059; 
+  border-radius: 20px;
+  color: #C5A059;
+  font-size: 11px;
+  font-weight: bold;
+  padding: 6px 12px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  transition: all 0.3s ease;
+  z-index: 10;
+}
+
+
+.back-btn:active {
+  background-color: #C5A059;
+  color: #1A0F0A;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 34px;
+  font-family: 'Playfair Display', serif; 
+  color: #C5A059; 
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.8); 
+  letter-spacing: 1px;
+}
+
+.header p {
+  margin: 10px 0 0;
+  color: #bfaea3; 
+  font-size: 15px;
+  opacity: 0.9;
+}
+
+/* Kategoriler (Yatay Kaydırma) */
+
+.category-nav::-webkit-scrollbar {
+  display: none;
+}
+
+.category-nav {
+  display: flex;
+  overflow-x: auto;
+  padding: 15px;
+  gap: 10px;
+  
+  
+  background: linear-gradient(to right, #3A2315 0%, #1A0F0A 50%, #050201 100%);
+  
+  border-bottom: 1px solid #3A2315; 
+  white-space: nowrap;
+  width: 100%;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+.category-nav::-webkit-scrollbar {
+  display: none;
+}
+.category-nav {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* --- KATEGORİ BUTONLARI --- */
+.category-button {
+  padding: 8px 16px;
+  border: 1px solid #C5A059; 
+  background-color: transparent;
+  color: #C5A059; 
+  border-radius: 20px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.category-button.active {
+  background-color: #C5A059; 
+  color: #1A0F0A; 
+  box-shadow: 0 2px 8px rgba(197, 160, 89, 0.4); 
+}
+
+/* Ürün Listesi */
+.product-list {
+  padding: 20px;
+  
+  
+}
+
+.product-card {
+  border-bottom: 1px solid #3A2315; 
+  padding: 20px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  
+}
+.product-image {
+  width: 100%; 
+  height: 220px; 
+  object-fit: cover; 
+  border-radius: 12px; 
+  box-shadow: 0 4px 6px rgba(0,0,0,0.05); 
+}
+
+.product-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  
+  
+}
+
+.product-name {
+  margin: 0;
+  font-size: 18px;
+  color: #ffffff; 
+  
+}
+
+.product-price {
+  font-weight: bold;
+  color: #C5A059; 
+  font-size: 18px;
+}
+
+.product-description {
+  margin: 5px 0 0;
+  color: #bfaea3; 
+  font-size: 14px;
+}
+.product-list h2 {
+  color: #C5A059; 
+  padding-bottom: 10px;
+  border-bottom: 1px solid #3A2315; 
+}
+
+
+
+/* --- ANA SAYFA (LANDING PAGE) TASARIMI --- */
+
+.landing-page {
+  width: 100%;
+  min-height: 100vh; /* Ekranın tamamını kaplar */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between; /* İçeriği ortaya, footeri en alta iter */
+  
+  
+  /* background-image: url('/images/arkaplan.jpg'); */
+  /* background-size: cover; */
+  /* background-position: center; */
+  
+  /* Sol üstten (açık) sağ alta (koyu) geçiş */
+  background: linear-gradient(to bottom right, #3A2315 0%, #1A0F0A 50%, #080402 100%);
+  color: white;
+  text-align: center;
+}
+
+.landing-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.cafe-title {
+  font-size: 30px; 
+  font-family: 'Playfair Display', serif; 
+  margin: 0 0 10px 0;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.5); 
+  color: #C5A059;
+}
+/* --- YENİ EKLENEN LOGO KISMI --- */
+.cafe-logo {
+  width: 180px;
+  max-width: 70vw; 
+  height: auto; 
+  margin-bottom: 15px; 
+  object-fit: contain;
+}
+
+.welcome-text {
+  font-size: 18px;
+  margin-bottom: 40px;
+  opacity: 0.9;
+  color: white;
+
+}
+
+/* Menüye Git Butonu */
+.go-to-menu-btn {
+  padding: 15px 40px;
+  font-size: 20px;
+  background-color: #C5A059; 
+  color: white;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  font-weight: bold;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+  transition: transform 0.2s; 
+}
+
+
+.go-to-menu-btn:active {
+  transform: scale(0.95);
+}
+
+/* Alt Bilgi ve Sosyal Medya Kısmı */
+.landing-footer {
+  width: 100%;
+  padding: 25px 20px;
+  background-color: rgba(0, 0, 0, 0.4); 
+  backdrop-filter: blur(5px); 
+}
+
+.location {
+  margin-bottom: 15px;
+  font-size: 14px;
+}
+
+.social-media {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+/* Sosyal Medya Linkleri */
+.social-media a {
+  color: #fff;
+  text-decoration: none; 
+  font-weight: bold;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
